@@ -1,6 +1,6 @@
 from fastapi import FastAPI,Depends
 from sqlalchemy.orm import Session
-from fastapi.databases import engine, Base, get_db
+from databases import engine, Base, get_db
 from models import ProductModel
 from schemas import ProductCreate
 import models #python opens models.py as a result of which Base knows the table products 

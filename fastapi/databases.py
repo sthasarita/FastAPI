@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 
 # Import sessionmaker, which creates Session objects.
 # Import declarative_base, which is used as the parent class for all database models.
-from sqlalchemy.orm import sessionmaker, declarative_base,Session
+from sqlalchemy.orm import sessionmaker, declarative_base
 
 
 # -------------------------------------------------------------------

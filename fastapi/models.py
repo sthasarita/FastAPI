@@ -1,5 +1,5 @@
 from sqlalchemy import  Column, Integer, String, Float
-from fastapi.databases import Base
+from databases import Base
 
 #ProductModel represents as well as makes the database table as sqlalchemy understand it and makes the table
 class ProductModel(Base): 
